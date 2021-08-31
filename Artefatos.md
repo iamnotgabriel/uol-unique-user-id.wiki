@@ -1,5 +1,3 @@
-# ARTEFATOS
-
 ## Gestão de equipes
 #### Backlog
 Backlog das futuras entregas de previsão das entrega
