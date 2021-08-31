@@ -1,9 +1,9 @@
 # UOL unique user id wiki
 
-Official documentation for [unique user identification](https://github.com/gfborges/uol-unique-user-id).
+Documentação oficial do projeto: [unique user identification](https://github.com/gfborges/uol-unique-user-id).
 
 ## Content
-This document refers to the users documentation and some of the documents related to the project's management.  
+Essa documentação se refere a documentação de usuário e documentação do processo de desenvolvimento do projeto.
 
 ## Written by:
  * [Gabriel B.](#)  - SM
