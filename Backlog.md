@@ -1,5 +1,3 @@
-# BACKLOG
-
 ## SPRINT01 - Arroz doce
 [defininir escopo da sprint]
 #### Front-end mock de cadastro
