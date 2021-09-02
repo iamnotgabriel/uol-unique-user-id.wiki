@@ -26,6 +26,7 @@
 [linkar issue]
 
 ## SPRINT03 - Curau de milho
+REPENSAR ESSA ENTREGA
 [defininir escopo da sprint]
 #### Deploy do front-end
 [definir]   
