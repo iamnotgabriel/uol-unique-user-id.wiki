@@ -7,13 +7,14 @@ Descrição do escopo do projeto com contextualização.
 Artefato se encontra [neste link](#)
 ## Gestão de projetos
 #### Termo de abertura de projeto
-[definir]
+Contrato de início do projeto com definição de escopo, previões e restrições do projeto.   
+O artefato se encontra [neste link](https://docs.google.com/document/d/1d1SFofJpP6Wah9lnHA_bAyBXMAQP8PZD/edit?usp=sharing&ouid=116646626067355111918&rtpof=true&sd=true)
 #### Gerenciamento de Escopo
 [definir]
 #### Gerenciamento de Cronograma
 [definir]
 #### Gerenciamento de Custo
-[definir]
+Definir o orçamento e gastos previstos para cada sprint.
 
 ## Governança de TI
 #### Desing Thinking
