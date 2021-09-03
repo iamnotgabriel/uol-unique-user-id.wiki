@@ -2,8 +2,17 @@
 
 Documentação oficial do projeto: [unique user identification](https://github.com/gfborges/uol-unique-user-id).
 
-## Content
+## Conteúdo
 Essa documentação se refere a documentação de usuário e documentação do processo de desenvolvimento do projeto.
+
+## Contextualização
+Com o avanço dos produtos web, a caixa de email tornou-se essencial. Por isso, é corriquiramente o alvo de fraudadores
+em buscas de vítimas. Estes fraudares para não serem detectados têm múltiplas contas de email em plataformas que oferecem
+estes serviço de graça como o bol da uol.
+O objetivo deste trabalho é desenvolver uma ferramenta que possa identificar usuários únicos durante processo de cadastro
+como parte de um sistema anti-fraude. Para isso exploraremos a eficácia das segintes soluções: identificação do aparelho
+(device fingerprint), coleta de dados adicionais além dos campos preehidos e um modelo ML de associação para identificar 
+usuários novos já cadastrados.
 
 ## Written by:
  * [Gabriel B.](#)  - SM
