@@ -14,7 +14,7 @@ O artefato se encontra [neste link](https://docs.google.com/document/d/1d1SFofJp
 #### Gerenciamento de Cronograma
 [definir]
 #### Gerenciamento de Custo
-Definir o orçamento e gastos previstos para cada sprint.
+Definir o orçamento e gastos previstos para cada sprint.  
 O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1izSyWIwgFn8tcuzM_Zy9qNZrY11KIkHXHrg-38M1OgU/edit?usp=sharing)
 
 ## Governança de TI
