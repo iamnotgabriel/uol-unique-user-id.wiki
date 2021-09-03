@@ -21,11 +21,3 @@ usuários novos já cadastrados.
  * [Isabelle O.](#) - PO
  * [Samuel C.](#)   - DEV
  * [Victoria R.](#) - DEV 
-
-## Written by:
- * [Gabriel B.](#)  - SM
- * [Gabriel M.](#)  - DEV
- * [Gustavo L.](#)  - DEV
- * [Isabelle O.](#) - PO
- * [Samuel C.](#)   - DEV
- * [Victoria R.](#) - DEV 
