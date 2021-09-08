@@ -12,7 +12,8 @@ O artefato se encontra [neste link](https://docs.google.com/document/d/1d1SFofJp
 #### Gerenciamento de Escopo
 [definir]
 #### Gerenciamento de Cronograma
-[definir]
+Cronograma do projeto em um diagrama de gantt.   
+O artefato se entra [neste link](https://drive.google.com/file/d/11Y0lhOTYQvWc6dUVXAy1PLrzvMUjaicL/view?usp=sharing)
 #### Gerenciamento de Custo
 Definir o orçamento e gastos previstos para cada sprint.  
 O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1izSyWIwgFn8tcuzM_Zy9qNZrY11KIkHXHrg-38M1OgU/edit?usp=sharing)
