@@ -1,5 +1,7 @@
 ## SPRINT01 - Arroz doce
-[defininir escopo da sprint]
+Essa sprint se concentra em criar a essência da solução (cadastro e listagem de usuários únicos) focando na coleta dos dados.
+Para identificar usuário únicos será usado o device-id, o que não distingue entre usuários diferentes que usam o mesmo aparelho.
+
 #### Front-end mock de cadastro
 Cadastro mock de clientes para um email   
 [linkar issue]
