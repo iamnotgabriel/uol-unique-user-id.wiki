@@ -26,7 +26,7 @@ Processo de compreenção de problemas e solução nas seguintes etapas:
  * Ideias
  * Prototipação
  * Teste
-O artefato deste entregável se encontra [neste link](#)  
+O artefato deste entregável se encontra [neste link](https://drive.google.com/file/d/19ZxRJf5j0TSlY6hAlI9anPhUaHA4oD4z/view?usp=sharing)  
 
 ## Inteligência artificial
 #### Business Understanding
