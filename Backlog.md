@@ -3,23 +3,25 @@ Essa sprint se concentra em criar a essência da solução (cadastro e listagem 
 Para identificar usuário únicos será usado o device-id, o que não distingue entre usuários diferentes que usam o mesmo aparelho.
 
 #### Front-end mock de cadastro
-Cadastro mock de clientes para um email   
-[linkar issue]
+Cadastro mock de clientes para um email
+Front-end do cadastro pode ser visto [neste link](https://bolmail.netlify.app/)
+
 #### Coleta de parâmetros para identificação
-No cadastro mock, coletar parâmetros extras identificar o usuário.     
-[linkar issue]
+No cadastro mock, coletar parâmetros extras para identificar o usuário. Os parâmetros para identificação serão:
+ * [device id](#)
+ * [tempo de início e fim do cadastro](#)
+ * [contagem de quantas vezes ele colou algum texto no cadastro](#)
 #### Backend mock de cadastro
 Back-end para permanencia dos cadastros e metadados de cadastro no banco de dados.  
 [linkar issue]
 #### Listagem dos cadastros com id único
 Listar clientes em uma tabela com o seu identificador único.   
-[linkar issue]
 
 ***
 
-
 ## SPRINT02 - Bala de goma
-[defininir escopo da sprint]
+Com base nos parâmetros coletados, usar o algoritmo Apriori para associar novos cadastros com os existêntes.   
+
 #### Refinamento dos dados(front-end)
 [definir]   
 [linkar issue]
@@ -48,7 +50,7 @@ REPENSAR ESSA ENTREGA
 ***
 
 ## SPRINT04 - Doce de leite
-[defininir escopo da sprint]
+Personalização dos parâmetros.
 #### Tunning do modelo
 [definir]   
 [linkar issue]
