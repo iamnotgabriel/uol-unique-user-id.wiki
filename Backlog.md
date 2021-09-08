@@ -12,7 +12,10 @@ Back-end para permanencia dos cadastros e metadados de cadastro no banco de dado
 #### Listagem dos cadastros com id único
 Listar clientes em uma tabela com o seu identificador único.   
 [linkar issue]
-<hr/>
+
+***
+
+
 ## SPRINT02 - Bala de goma
 [defininir escopo da sprint]
 #### Refinamento dos dados(front-end)
@@ -24,7 +27,9 @@ Listar clientes em uma tabela com o seu identificador único.
 #### Desenvolvimento do modelo
 [definir]   
 [linkar issue]
-<hr/>
+
+***
+
 ## SPRINT03 - Curau de milho
 REPENSAR ESSA ENTREGA
 [defininir escopo da sprint]
@@ -37,7 +42,9 @@ REPENSAR ESSA ENTREGA
 #### Deploy do modelo como micro-serviço
 [definir]   
 [linkar issue]
-<hr/>
+
+***
+
 ## SPRINT04 - Doce de leite
 [defininir escopo da sprint]
 #### Tunning do modelo
