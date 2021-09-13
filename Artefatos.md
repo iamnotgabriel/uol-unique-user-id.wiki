@@ -5,15 +5,17 @@ Artefato se encontra [neste link](https://github.com/gfborges/uol-unique-user-id
 #### Contextualização
 Descrição do escopo do projeto com contextualização.     
 Artefato se encontra [neste link](https://github.com/gfborges/uol-unique-user-id/wiki)
+
 ## Gestão de projetos
 #### Termo de abertura de projeto
 Contrato de início do projeto com definição de escopo, previões e restrições do projeto.     
 O artefato se encontra [neste link](https://docs.google.com/document/d/1d1SFofJpP6Wah9lnHA_bAyBXMAQP8PZD/edit?usp=sharing&ouid=116646626067355111918&rtpof=true&sd=true)
+
 #### Gerenciamento de Escopo
-Definir o escopo de trabalho do projeto
-O primeiro artefato se encontra [nesse link](https://docs.google.com/document/d/1wX5xCRdCP65Ry3nLKVN8fbIB6Z2VlX34CyRN8Umvthk/edit?usp=sharing)
-O segundo artefado s encontra [nesse link](https://drive.google.com/file/d/1HXlR9UrdVUSxV62fXWKKv2pm3OI3MHSP/view?usp=sharing
-EAPdrive.google.com)
+Definir o escopo de trabalho do projeto.    
+O primeiro artefato se encontra [nesse link](https://docs.google.com/document/d/1wX5xCRdCP65Ry3nLKVN8fbIB6Z2VlX34CyRN8Umvthk/edit?usp=sharing)   
+O segundo artefado s encontra [nesse link](https://drive.google.com/file/d/1HXlR9UrdVUSxV62fXWKKv2pm3OI3MHSP/view?usp=sharing)
+
 #### Gerenciamento de Cronograma
 Cronograma do projeto em um diagrama de gantt.   
 O artefato se entra [neste link](https://drive.google.com/file/d/1R04eO7mHnFZt7yk5xc5udKBt7y5Ddbxk/view?usp=sharing)
