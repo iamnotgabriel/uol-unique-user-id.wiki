@@ -15,6 +15,7 @@ Cria um novo usuário.
 |  --- |  --- | ---  | --- |
 | name |  string | nome do cliente  | "Michael Scott" |
 | email | string | email do cliente  | "michael.scott@dunder.mufflin.com" |
-| phone | string | telefone do cliente, somente números  | "1239054979" |
+| phone* | string | telefone do cliente  | "1239054979" |
 | password | string | senha do cliente  | "treath_level_midnight" |
+* o telefone deve conter somente números.
 
