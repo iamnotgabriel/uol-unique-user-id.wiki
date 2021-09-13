@@ -1,4 +1,4 @@
-# GET /users
+# GET /api/users
 Lista todos os usuários cadastrados.
 Retorna uma lista de objetos conforme a tabela a baixo:
 | campo |  tipo | descrição  | exemplo |
@@ -9,7 +9,7 @@ Retorna uma lista de objetos conforme a tabela a baixo:
 | password | string | senha do cliente  | "treath_level_midnight" |
 | uniqueId | string | id único do cliente  | "b00478ahdv" |
 
-# POST /users
+# POST /api/users
 Cria um novo usuário.
 | campo |  tipo | descrição  | exemplo |
 |  --- |  --- | ---  | --- |
