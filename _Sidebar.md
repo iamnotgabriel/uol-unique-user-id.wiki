@@ -1,3 +1,3 @@
-<ol>
+<ul>
    <li> /users </li>
-</ol>
+</ul>
