@@ -10,7 +10,10 @@ Artefato se encontra [neste link](https://github.com/gfborges/uol-unique-user-id
 Contrato de início do projeto com definição de escopo, previões e restrições do projeto.     
 O artefato se encontra [neste link](https://docs.google.com/document/d/1d1SFofJpP6Wah9lnHA_bAyBXMAQP8PZD/edit?usp=sharing&ouid=116646626067355111918&rtpof=true&sd=true)
 #### Gerenciamento de Escopo
-[definir]
+Definir o escopo de trabalho do projeto
+O primeiro artefato se encontra [nesse link](https://docs.google.com/document/d/1wX5xCRdCP65Ry3nLKVN8fbIB6Z2VlX34CyRN8Umvthk/edit?usp=sharing)
+O segundo artefado s encontra [nesse link](https://drive.google.com/file/d/1HXlR9UrdVUSxV62fXWKKv2pm3OI3MHSP/view?usp=sharing
+EAPdrive.google.com)
 #### Gerenciamento de Cronograma
 Cronograma do projeto em um diagrama de gantt.   
 O artefato se entra [neste link](https://drive.google.com/file/d/1R04eO7mHnFZt7yk5xc5udKBt7y5Ddbxk/view?usp=sharing)
@@ -26,7 +29,7 @@ Processo de compreenção de problemas e solução nas seguintes etapas:
  * Defiição
  * Ideias
  * Prototipação
- * Teste    
+ * Teste  
 O artefato deste entregável se encontra [neste link](https://drive.google.com/file/d/19ZxRJf5j0TSlY6hAlI9anPhUaHA4oD4z/view?usp=sharing)  
 
 ## Inteligência artificial
