@@ -18,7 +18,7 @@ O segundo artefado s encontra [nesse link](https://drive.google.com/file/d/1HXlR
 
 #### Gerenciamento de Cronograma
 Cronograma do projeto em um diagrama de gantt.   
-O artefato se entra [neste link](https://drive.google.com/file/d/1R04eO7mHnFZt7yk5xc5udKBt7y5Ddbxk/view?usp=sharing)
+O artefato se entra [neste link](https://drive.google.com/file/d/1R04eO7mHnFZt7yk5xc5udKBt7y5Ddbxk/view?usp=sharing)   
 O segundo artefato se encontra [neste link](https://drive.google.com/file/d/1vu_VgvMg8rdzyplZBzxJBuc9qQHsY223/view?usp=sharing)
 
 #### Gerenciamento de Custo
