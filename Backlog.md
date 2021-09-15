@@ -22,14 +22,11 @@ Listar clientes em uma tabela com o seu identificador único.
 ## SPRINT02 - Bala de goma
 Com base nos parâmetros coletados, usar o algoritmo Apriori para associar novos cadastros com os existêntes.   
 
-#### Refinamento dos dados(front-end)
-[definir]   
-[linkar issue]
 #### Limpar dados obtidos
-[definir]   
+Fazer endpoint para devolver base de dados em csv com cadastro de dados coletados do cadastro.
 [linkar issue]
 #### Desenvolvimento do modelo
-[definir]   
+Desenvolver um modelo ML com algoritmo apriori para classificar o usuário com seu id único. 
 [linkar issue]
 
 ***
