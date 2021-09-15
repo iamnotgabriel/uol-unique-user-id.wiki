@@ -7,7 +7,7 @@ Retorna uma lista de objetos conforme a tabela a baixo:
 | email | string | email do cliente  | "michael.scott@dunder.mufflin.com" |
 | phone | string | telefone do cliente, somente números  | "1239054979" |
 | password | string | senha do cliente  | "treath_level_midnight" |
-| uniqueId | string | id único do cliente  | "b00478ahdv" |
+| uniqueId | string | id único do cliente  | "1b2c02dee1142906f5f8a470534d1004" |
 
 # POST /api/users
 Cria um novo usuário.
