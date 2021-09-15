@@ -1,4 +1,4 @@
-# GET /api/users
+### GET /api/users
 Lista todos os usuários cadastrados.
 Retorna uma lista de objetos conforme a tabela a baixo:
 | campo |  tipo | descrição  | exemplo |
@@ -8,7 +8,7 @@ Retorna uma lista de objetos conforme a tabela a baixo:
 | phone | string | telefone do cliente, somente números  | "1239054979" |
 | uniqueId | string | id único do cliente  | "1b2c02dee1142906f5f8a470534d1004" |
 
-# POST /api/users
+### POST /api/users
 Cria um novo usuário.
 | campo |  tipo | descrição  | exemplo |
 |  --- |  --- | ---  | --- |
