@@ -23,5 +23,5 @@ Cria um novo usuário.
 | ip** | string | ip do cliente  | "2809:431:jkak:6cee:12b2:c8gg:ceee:4555" |
 | timezone | string | fuso horário do cliente | "America/Sao_Paulo" |  
   
-\* o telefone deve conter somente números.
-**formato do ip é ipv6
+\* o telefone deve conter somente números.  
+**formato do ip é ipv6.  
