@@ -1,6 +1,6 @@
 ## Gestão de equipes
 #### Backlog
-Backlog das futuras entregas de previsão das entrega.    
+Backlog do produto.    
 Artefato se encontra [neste link](https://github.com/gfborges/uol-unique-user-id/wiki/Backlog). 
 #### Contextualização
 Descrição do escopo do projeto com contextualização.     
