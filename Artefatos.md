@@ -21,7 +21,8 @@ Cronograma do projeto em um diagrama de gantt.
 O artefato se entra [neste link](https://drive.google.com/file/d/1R04eO7mHnFZt7yk5xc5udKBt7y5Ddbxk/view?usp=sharing)
 #### Gerenciamento de Custo
 Definir o orçamento e gastos previstos para cada sprint.  
-O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1izSyWIwgFn8tcuzM_Zy9qNZrY11KIkHXHrg-38M1OgU/edit?usp=sharing)
+O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1izSyWIwgFn8tcuzM_Zy9qNZrY11KIkHXHrg-38M1OgU/edit?usp=sharing)   
+O segundo artefato se encontra [neste link](https://drive.google.com/file/d/1vu_VgvMg8rdzyplZBzxJBuc9qQHsY223/view?usp=sharing)
 
 ## Governança de TI
 #### Desing Thinking
