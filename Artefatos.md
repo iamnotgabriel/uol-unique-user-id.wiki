@@ -19,6 +19,7 @@ O segundo artefado s encontra [nesse link](https://drive.google.com/file/d/1HXlR
 #### Gerenciamento de Cronograma
 Cronograma do projeto em um diagrama de gantt.   
 O artefato se entra [neste link](https://drive.google.com/file/d/1R04eO7mHnFZt7yk5xc5udKBt7y5Ddbxk/view?usp=sharing)
+
 #### Gerenciamento de Custo
 Definir o orçamento e gastos previstos para cada sprint.  
 O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1izSyWIwgFn8tcuzM_Zy9qNZrY11KIkHXHrg-38M1OgU/edit?usp=sharing)   
@@ -33,7 +34,7 @@ Processo de compreenção de problemas e solução nas seguintes etapas:
  * Ideias
  * Prototipação
  * Teste  
-O artefato deste entregável se encontra [neste link](https://drive.google.com/file/d/19ZxRJf5j0TSlY6hAlI9anPhUaHA4oD4z/view?usp=sharing)  
+O artefato deste entregável se encontra [neste link](https://drive.google.com/file/d/1Wy9mPfnzQ3FVJHl_r0DRy_SjOsYpIvY6/view?usp=sharing)  
 
 ## Inteligência artificial
 #### Business Understanding
