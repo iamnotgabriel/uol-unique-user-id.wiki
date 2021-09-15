@@ -21,6 +21,7 @@ Cria um novo usuário.
 | startTime | int | epoch do início do cadastro  | 1631704277016 |
 | endTime | int | epoch do fim do cadastro | 1631704319110 |
 | ip** | string | ip do cliente  | "2809:431:jkak:6cee:12b2:c8gg:ceee:4555" |
-| timezone | string | fuso horário do cliente | "America/Sao_Paulo" |
+| timezone | string | fuso horário do cliente | "America/Sao_Paulo" |  
+  
 \* o telefone deve conter somente números.
 **formato do ip é ipv6
