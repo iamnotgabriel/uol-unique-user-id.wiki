@@ -25,7 +25,7 @@ Cria um novo usuário.
 | screenHeight| `int` | altura da tela do dispositivo| `1080` |
 | screenWidth| `int` | largura da tela do dispositivo | `2560` |
 | browser | `string` | navegador utilizado pelo cliente | `"chrome"` |
-| os | `string` | sistema operacional utilizado pelo cliente | `"Win32"` |  
+| os | `string` | sistema operacional utilizado pelo cliente | `"Windowns 10"` |  
   
 \* o telefone deve conter somente números.  
 **formato do ip é ipv4.  
