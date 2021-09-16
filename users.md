@@ -20,8 +20,12 @@ Cria um novo usuário.
 | pasteCount | `int` | número de vezes que o cliente copiou texto na página | `3` |
 | startTime | `int` | epoch do início do cadastro  | `1631704277016` |
 | endTime | `int` | epoch do fim do cadastro | `1631704319110` |
-| ip** | `string` | ip do cliente  | `"2809:431:jkak:6cee:12b2:c8gg:ceee:4555"` |
+| ip** | `string` | ip do cliente  | `"100.137.184.236"` |
 | timezone | `string` | fuso horário do cliente | `"America/Sao_Paulo"` |  
+| screenHeight| `int` | altura da tela do dispositivo| `1080` |
+| screenWidth| `int` | largura da tela do dispositivo | `2560` |
+| browser | `string` | navegador utilizado pelo cliente | `"chrome"` |
+| os | `string` | sistema operacional utilizado pelo cliente | `"Win32"` |  
   
 \* o telefone deve conter somente números.  
-**formato do ip é ipv6.  
+**formato do ip é ipv4.  
