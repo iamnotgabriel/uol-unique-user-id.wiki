@@ -15,7 +15,7 @@ como parte de um sistema anti-fraude. Para isso exploraremos a eficácia das seg
 usuários novos já cadastrados.
   
 ### Links extras
- - [repositório do front-end](https://github.com/gfborges/uol-unique-user-id/wiki/front-end)  
+ - [repositório do front-end](https://github.com/gfborges/uol-unique-user-front-end)  
   
 ## Written by:
  * [Gabriel B.](#)  - SM
