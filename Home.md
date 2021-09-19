@@ -13,7 +13,10 @@ O objetivo deste trabalho é desenvolver uma ferramenta que possa identificar us
 como parte de um sistema anti-fraude. Para isso exploraremos a eficácia das segintes soluções: identificação do aparelho
 (device fingerprint), coleta de dados adicionais além dos campos preehidos e um modelo ML de associação para identificar 
 usuários novos já cadastrados.
-
+  
+### Links extras
+ - [repositório do front-end](https://github.com/gfborges/uol-unique-user-id/wiki/front-end)  
+  
 ## Written by:
  * [Gabriel B.](#)  - SM
  * [Gabriel M.](#)  - DEV
