@@ -14,18 +14,17 @@ Cria um novo usuário.
 |  --- |  --- | ---  | --- |
 | name | `string` | nome do cliente  | `"Michael Scott"` |
 | email | `string` | email do cliente  | `"michael.scott@dunder.mufflin.com"` |
-| phone* | `string` | telefone do cliente  | `"(12) 93905-4979"` |
+| phone | `string` | telefone do cliente  | `"(12) 93905-4979"` |
 | password | `string` | senha do cliente  | `"treath_level_midnight"` |
 | deviceId | `string` | identificador do aparelho usado no cadastro  | `"1b2c02dee1142906f5f8a470534d1004"` |
 | pasteCount | `int` | número de vezes que o cliente copiou texto na página | `3` |
 | startTime | `int` | epoch do início do cadastro  | `1631704277016` |
 | endTime | `int` | epoch do fim do cadastro | `1631704319110` |
-| ip** | `string` | ip do cliente  | `"100.137.184.236"` |
+| ip* | `string` | ip do cliente  | `"100.137.184.236"` |
 | timezone | `string` | fuso horário do cliente | `"America/Sao_Paulo"` |  
 | screenHeight| `int` | altura da tela do dispositivo| `1080` |
 | screenWidth| `int` | largura da tela do dispositivo | `2560` |
 | browser | `string` | navegador utilizado pelo cliente | `"chrome"` |
-| os | `string` | sistema operacional utilizado pelo cliente | `"Windowns 10"` |  
+| os | `string` | sistema operacional utilizado pelo cliente | `"Windowns 10"` |    
   
-\* o telefone deve conter somente números.  
-**formato do ip é ipv4.  
+\*formato do ip é ipv4.  
