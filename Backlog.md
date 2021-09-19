@@ -17,7 +17,7 @@ Back-end para permanencia dos cadastros e metadados de cadastro no banco de dado
 #### Listagem dos cadastros com id único
 Listar clientes em uma tabela com o seu identificador único.  
   
-## Releases
+#### Releases
  * [front-end](https://github.com/gfborges/uol-unique-user-front-end/releases/tag/v1.0.0)
  * [back-end](https://github.com/gfborges/uol-unique-user-id/releases/tag/v1.0.0)
   
