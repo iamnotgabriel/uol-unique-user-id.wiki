@@ -36,16 +36,18 @@ Desenvolver um modelo ML com algoritmo apriori para classificar o usuário com s
 ***
 
 ## SPRINT03 - Curau de milho
-REPENSAR ESSA ENTREGA
-[defininir escopo da sprint]
-#### Deploy do front-end
-[definir]   
+DETALHAR ENTREGA
+Essa sprint terá o foco em gerenciar o funcionamento da solução.  
+#### Toggle modelo ML
+Desativar o modelo ML
 [linkar issue]
-#### Deploy dos back-end
-[definir]   
+  
+#### Classificar manualmente
+Classificar manualmente o para ajustar o modelo 
 [linkar issue]
-#### Deploy do modelo como micro-serviço
-[definir]   
+  
+#### Escolher parâmetros do modelo ML
+Escolher os parâmetros usados no modelo.  
 [linkar issue]
 
 ***
@@ -53,10 +55,10 @@ REPENSAR ESSA ENTREGA
 ## SPRINT04 - Doce de leite
 Personalização dos parâmetros.
 #### Tunning do modelo
-[definir]   
+Ajustar o modelo para maximizar e performance.
 [linkar issue]
 #### Retoques no layout do front-end
-[definir]   
+Reajustar layouts e a página de gerecimento da solução
 [linkar issue]
 
 
