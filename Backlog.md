@@ -36,7 +36,7 @@ Desenvolver um modelo ML com algoritmo apriori para classificar o usuário com s
 ***
 
 ## SPRINT03 - Curau de milho
-DETALHAR ENTREGA
+DETALHAR ENTREGA   
 Essa sprint terá o foco em gerenciar o funcionamento da solução.  
 #### Toggle modelo ML
 Desativar o modelo ML
