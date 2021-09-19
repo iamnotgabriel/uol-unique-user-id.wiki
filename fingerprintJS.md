@@ -1,0 +1,2 @@
+É uma biblioteca para gerar devices ids, feita para controlar acesso e identificar usuários. Leia mais neste link [https://fingerprintjs.com/](https://fingerprintjs.com/).
+Uma demostração poder ser vista [nesse link](https://stackblitz.com/edit/react-vup4f9?file=src%2FApp.js)
