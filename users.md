@@ -14,7 +14,7 @@ Cria um novo usuário.
 |  --- |  --- | ---  | --- |
 | name | `string` | nome do cliente  | `"Michael Scott"` |
 | email | `string` | email do cliente  | `"michael.scott@dunder.mufflin.com"` |
-| phone* | `string` | telefone do cliente  | `"1239054979"` |
+| phone* | `string` | telefone do cliente  | `"(12) 93905-4979"` |
 | password | `string` | senha do cliente  | `"treath_level_midnight"` |
 | deviceId | `string` | identificador do aparelho usado no cadastro  | `"1b2c02dee1142906f5f8a470534d1004"` |
 | pasteCount | `int` | número de vezes que o cliente copiou texto na página | `3` |
