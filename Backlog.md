@@ -15,8 +15,12 @@ No cadastro mock, coletar parâmetros extras para identificar o usuário. Os par
 Back-end para permanencia dos cadastros e metadados de cadastro no banco de dados.  
 [linkar issue]
 #### Listagem dos cadastros com id único
-Listar clientes em uma tabela com o seu identificador único.   
-
+Listar clientes em uma tabela com o seu identificador único.  
+  
+## Releases
+ * [front-end](https://github.com/gfborges/uol-unique-user-front-end/releases/tag/v1.0.0)
+ * [back-end](https://github.com/gfborges/uol-unique-user-id/releases/tag/v1.0.0)
+  
 ***
 
 ## SPRINT02 - Bala de goma
