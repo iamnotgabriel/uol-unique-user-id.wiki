@@ -13,7 +13,6 @@ No cadastro mock, coletar parâmetros extras para identificar o usuário. Os par
  * [contagem de quantas vezes ele colou algum texto no cadastro](#)
 #### Backend mock de cadastro
 Back-end para permanencia dos cadastros e metadados de cadastro no banco de dados.  
-[linkar issue]
 #### Listagem dos cadastros com id único
 Listar clientes em uma tabela com o seu identificador único.  
   
