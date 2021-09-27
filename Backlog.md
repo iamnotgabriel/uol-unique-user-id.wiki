@@ -21,7 +21,6 @@ Listar clientes em uma tabela com o seu identificador único.
  * [back-end](https://github.com/gfborges/uol-unique-user-id/releases/tag/v1.0.0)
   
 ***
-
 ## SPRINT02 - Bala de goma
 Com base nos parâmetros coletados, usar o algoritmo Apriori para associar novos cadastros com os existêntes.   
 
@@ -33,8 +32,19 @@ Desenvolver um modelo ML com algoritmo apriori para classificar o usuário com s
 [linkar issue]
 
 ***
-
 ## SPRINT03 - Curau de milho
+Coletar parâmetros de digitação do usuário
+
+#### Limpar dados obtidos
+Limpar e organizar os dados de digitação obtidos durante o cadastro.
+[linkar issue]
+
+#### Desenvolvimento do modelo
+Desenvolver um modelo ML para reconhecer assinatura de digitação do usuário
+[linkar issue]
+
+***
+## SPRINT04 - Doce de leite
 DETALHAR ENTREGA   
 Essa sprint terá o foco em gerenciar o funcionamento da solução.  
 #### Toggle modelo ML
@@ -48,16 +58,4 @@ Classificar manualmente o para ajustar o modelo
 #### Escolher parâmetros do modelo ML
 Escolher os parâmetros usados no modelo.  
 [linkar issue]
-
-***
-
-## SPRINT04 - Doce de leite
-Personalização dos parâmetros.
-#### Tunning do modelo
-Ajustar o modelo para maximizar e performance.
-[linkar issue]
-#### Retoques no layout do front-end
-Reajustar layouts e a página de gerecimento da solução
-[linkar issue]
-
 
