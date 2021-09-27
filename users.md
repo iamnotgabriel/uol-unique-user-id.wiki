@@ -26,5 +26,7 @@ Cria um novo usuário.
 | screenWidth| `int` | largura da tela do dispositivo | `2560` |
 | browser | `string` | navegador utilizado pelo cliente | `"chrome"` |
 | os | `string` | sistema operacional utilizado pelo cliente | `"Windowns 10"` |    
-  
+| os | `string` | sistema operacional utilizado pelo cliente | `"Windowns 10"` |    
+| gpuName | `string` | nome da placa de vídeo | `"radeon 9"` |    
+| cpuCores | `int` | quantidade de núcleos da cpu | `4` |    
 \*formato do ip é ipv4.  
