@@ -26,6 +26,9 @@ O documento formal do cronograma se encontra [nesse link](https://docs.google.co
 Definir o orçamento e gastos previstos para cada sprint.  
 O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1izSyWIwgFn8tcuzM_Zy9qNZrY11KIkHXHrg-38M1OgU/edit?usp=sharing)   
 
+#### PETI
+Definir o plano estratégico do projeto.  
+O artefato se encontra [nesse link](https://docs.google.com/document/d/1_pEmydnwAP4HVTks_pQweM30OcA3-m5s/edit?usp=sharing&ouid=116646626067355111918&rtpof=true&sd=true)
 ## Governança de TI
 #### Desing Thinking
 Processo de compreenção de problemas e solução nas seguintes etapas:
