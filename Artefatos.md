@@ -40,7 +40,7 @@ Processo de compreenção de problemas e solução nas seguintes etapas:
  * Teste  
    
 O artefato da SPRINT Arroz doce se encontra [neste link](https://drive.google.com/file/d/1Wy9mPfnzQ3FVJHl_r0DRy_SjOsYpIvY6/view?usp=sharing).    
-O artefato da SPRINT Arroz doce se encontra [neste link](https://drive.google.com/file/d/1Wy9mPfnzQ3FVJHl_r0DRy_SjOsYpIvY6/view?usp=sharing).  
+O artefato da SPRINT Bala de goma se encontra [neste link](https://drive.google.com/file/d/17WgrIpcNGfCxuPWZvbb74TlbLBRvARR5/view?usp=sharing).  
 
 
 ## Inteligência artificial
