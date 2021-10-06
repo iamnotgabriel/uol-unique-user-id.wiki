@@ -27,7 +27,7 @@ Definir o orçamento e gastos previstos para cada sprint.
 O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1izSyWIwgFn8tcuzM_Zy9qNZrY11KIkHXHrg-38M1OgU/edit?usp=sharing)   
 
 ### Gerenciamento de Qualidade
-Definir os processos que garantem e controlam a qualidade.
+Definir os processos que garantem e controlam a qualidade.  
 O artefato se encontra [neste link](https://github.com/gfborges/uol-unique-user-id/wiki/Processo-de-desenvolvimento)  
 
 
