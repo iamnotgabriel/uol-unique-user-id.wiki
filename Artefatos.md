@@ -38,7 +38,10 @@ Processo de compreenção de problemas e solução nas seguintes etapas:
  * Ideias
  * Prototipação
  * Teste  
-O artefato deste entregável se encontra [neste link](https://drive.google.com/file/d/1Wy9mPfnzQ3FVJHl_r0DRy_SjOsYpIvY6/view?usp=sharing)  
+   
+O artefato da SPRINT Arroz doce se encontra [neste link](https://drive.google.com/file/d/1Wy9mPfnzQ3FVJHl_r0DRy_SjOsYpIvY6/view?usp=sharing).    
+O artefato da SPRINT Arroz doce se encontra [neste link](https://drive.google.com/file/d/1Wy9mPfnzQ3FVJHl_r0DRy_SjOsYpIvY6/view?usp=sharing).  
+
 
 ## Inteligência artificial
 #### Business Understanding
