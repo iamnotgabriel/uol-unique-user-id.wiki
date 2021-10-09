@@ -24,3 +24,4 @@ usuários novos já cadastrados.
  * [Isabelle O.](#) - PO
  * [Samuel C.](#)   - DEV
  * [Victoria R.](#) - DEV 
+ * [Eduardo Q.](#)  - DEV
