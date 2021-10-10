@@ -14,6 +14,7 @@ Recebe um objeto JSON com os dados do aparelho e devolve uma regra com o deviceI
 | browser | `string` | navegador usado no cadastro | `chrome` |
 #### reponse
 Devolve a regra com maior número de parâmetros e maior confiança.
+#### Rule
 |propriedade| tipo | descrição| exemplo |
 | --- | --- | --- | --- |
 | antecedent | `string[]` | lista de parâmetros da regra | `["768", "1366", "chrome", "189.122,211.089", "Windows 10"]` |
@@ -22,4 +23,5 @@ Devolve a regra com maior número de parâmetros e maior confiança.
 
 ### GET /ml/device/rules
 Lista todas as regras geradas pelo modelo Apriori.
-
+#### reponse
+[regra]()\[\]
