@@ -28,7 +28,7 @@ O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1izSy
 
 ### Gerenciamento de Qualidade
 Definir os processos que garantem e controlam a qualidade.  
-O artefato se encontra [neste link](https://github.com/gfborges/uol-unique-user-id/wiki/Processo-de-desenvolvimento)  
+O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1WFQLiIZc9Ob7V19ffzgfpMAwMYfg4BWhChPZfiKaMp8/edit?usp=sharing)  
 
 
 #### PETI
