@@ -31,9 +31,7 @@ Definir os processos que garantem e controlam a qualidade.
 O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1WFQLiIZc9Ob7V19ffzgfpMAwMYfg4BWhChPZfiKaMp8/edit?usp=sharing)  
 
 
-#### PETI
-Definir o plano estratégico do projeto.  
-O artefato se encontra [nesse link](https://docs.google.com/document/d/1_pEmydnwAP4HVTks_pQweM30OcA3-m5s/edit?usp=sharing&ouid=116646626067355111918&rtpof=true&sd=true)
+
 ## Governança de TI
 #### Desing Thinking
 Processo de compreenção de problemas e solução nas seguintes etapas:
@@ -47,6 +45,9 @@ Processo de compreenção de problemas e solução nas seguintes etapas:
 O artefato da SPRINT Arroz doce se encontra [neste link](https://drive.google.com/file/d/1Wy9mPfnzQ3FVJHl_r0DRy_SjOsYpIvY6/view?usp=sharing).    
 O artefato da SPRINT Bala de goma se encontra [neste link](https://drive.google.com/file/d/17WgrIpcNGfCxuPWZvbb74TlbLBRvARR5/view?usp=sharing).  
 
+#### PETI
+Definir o plano estratégico do projeto.  
+O artefato se encontra [nesse link](https://docs.google.com/document/d/1_pEmydnwAP4HVTks_pQweM30OcA3-m5s/edit?usp=sharing&ouid=116646626067355111918&rtpof=true&sd=true)
 
 ## Inteligência artificial
 #### Business Understanding
