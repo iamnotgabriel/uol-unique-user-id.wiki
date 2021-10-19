@@ -50,11 +50,4 @@ Definir o plano estratégico do projeto.
 O artefato se encontra [nesse link](https://docs.google.com/document/d/1_pEmydnwAP4HVTks_pQweM30OcA3-m5s/edit?usp=sharing&ouid=116646626067355111918&rtpof=true&sd=true)
 
 ## Inteligência artificial
-#### Business Understanding
-[definir]
-#### Data Understanding
-[definir]
-#### Data Preparation
-[definir]
-#### Modeling e Evaluation
-[definir]
+[Machine Learning](https://github.com/gfborges/uol-unique-user-ml)
