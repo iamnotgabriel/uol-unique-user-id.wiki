@@ -25,4 +25,4 @@ Devolve a regra com maior número de parâmetros e maior confiança.
 Lista todas as regras geradas pelo modelo Apriori.
 #### reponse
 Devolve lista de regra no mesmo formato do [endpoint de predict](https://github.com/gfborges/uol-unique-user-id/wiki/Machine-Learning#post-mldevicepredict).  
-`[regra](https://github.com/gfborges/uol-unique-user-id/wiki/Machine-Learning#rule)\[\]`
+Array([regra](https://github.com/gfborges/uol-unique-user-id/wiki/Machine-Learning#rule)>
