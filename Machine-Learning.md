@@ -19,7 +19,7 @@ Devolve a regra com maior número de parâmetros e maior confiança.
 | --- | --- | --- | --- |
 | antecedent | `string[]` | lista de parâmetros da regra | `["768", "1366", "chrome", "189.122,211.089", "Windows 10"]` |
 | consequent | `string` | deviceId | `98109hadoifh9809qerniuf8798` |
-| confidence | confidence | modelo da placa de video | 1.0 |
+| confidence | confidence | freq. do antecendente e consequente divido pela freq. do antecedente  | 1.0 |
 
 ### GET /ml/device/rules
 Lista todas as regras geradas pelo modelo Apriori.
