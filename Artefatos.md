@@ -30,7 +30,8 @@ O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1izSy
 Definir os processos que garantem e controlam a qualidade.  
 O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1WFQLiIZc9Ob7V19ffzgfpMAwMYfg4BWhChPZfiKaMp8/edit?usp=sharing)  
 
-
+#### Gerenciamento de RH
+O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1MogfKw3MK7g0zOA94Z16ehPVUZCr6pHTUAyC74mLBCE/edit?usp=sharing)  
 
 ## Governança de TI
 #### Desing Thinking
