@@ -33,6 +33,10 @@ O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1WFQL
 #### Gerenciamento de RH
 O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1MogfKw3MK7g0zOA94Z16ehPVUZCr6pHTUAyC74mLBCE/edit?usp=sharing)  
 
+#### Gerenciamento de Risco
+O artefato se encontra [neste link](https://docs.google.com/document/d/1ADUL6Muboz7exdMdU1SNa-oouSNfCu5pQDeGpOCvPwI/edit?usp=sharing) 
+
+
 ## Governança de TI
 #### Desing Thinking
 Processo de compreenção de problemas e solução nas seguintes etapas:
