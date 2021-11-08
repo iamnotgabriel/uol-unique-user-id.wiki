@@ -49,8 +49,7 @@ Processo de compreenção de problemas e solução nas seguintes etapas:
    
 O artefato da SPRINT Arroz doce se encontra [neste link](https://drive.google.com/file/d/1Wy9mPfnzQ3FVJHl_r0DRy_SjOsYpIvY6/view?usp=sharing).    
 O artefato da SPRINT Bala de goma se encontra [neste link](https://drive.google.com/file/d/17WgrIpcNGfCxuPWZvbb74TlbLBRvARR5/view?usp=sharing).  
-O artefato da SPRINT Curau de milho se encontra [neste link](https://drive.google.com/file/d/1Wy9mPfnzQ3FVJHl_r0DRy_SjOsYpIvY6/view?usp=sharing
-).  
+O artefato da SPRINT Curau de milho se encontra [neste link](https://drive.google.com/drive/folders/1ozocYuxlzeUPmwaeZyNq3IIg_M5lsJFu).  
 
 #### PETI
 Definir o plano estratégico do projeto.  
