@@ -54,8 +54,9 @@ O artefato da SPRINT Bala de goma se encontra [neste link](https://drive.google.
 Definir o plano estratégico do projeto.  
 O artefato se encontra [nesse link](https://docs.google.com/document/d/1_pEmydnwAP4HVTks_pQweM30OcA3-m5s/edit?usp=sharing&ouid=116646626067355111918&rtpof=true&sd=true)
 
-## Inteligência artificial
-[Machine Learning](https://github.com/gfborges/uol-unique-user-ml)
 #### Catálogo de serviço
 Definir o produto como serviço.
 [Catálogo de serviços](https://docs.google.com/document/d/1Xhe2IeZcqRtI1EJrrxA76H-8Y32KthJI0eTxpYrZWW8/edit?usp=sharing) 
+
+## Inteligência artificial
+[Machine Learning](https://github.com/gfborges/uol-unique-user-ml)
