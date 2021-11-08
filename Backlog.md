@@ -45,17 +45,12 @@ Desenvolver um modelo ML para reconhecer assinatura de digitação do usuário
 
 ***
 ## SPRINT04 - Doce de leite
-DETALHAR ENTREGA   
 Essa sprint terá o foco em gerenciar o funcionamento da solução.  
-#### Toggle modelo ML
-Desativar o modelo ML
+#### Configurar modelo ML
+Desativar escolher o modelo ML
 [linkar issue]
   
 #### Classificar manualmente
 Classificar manualmente o para ajustar o modelo 
-[linkar issue]
-  
-#### Escolher parâmetros do modelo ML
-Escolher os parâmetros usados no modelo.  
 [linkar issue]
 
