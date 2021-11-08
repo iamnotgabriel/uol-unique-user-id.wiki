@@ -56,3 +56,6 @@ O artefato se encontra [nesse link](https://docs.google.com/document/d/1_pEmydnw
 
 ## Inteligência artificial
 [Machine Learning](https://github.com/gfborges/uol-unique-user-ml)
+#### Catálogo de serviço
+Definir o produto como serviço.
+[Catálogo de serviços](https://docs.google.com/document/d/1Xhe2IeZcqRtI1EJrrxA76H-8Y32KthJI0eTxpYrZWW8/edit?usp=sharing) 
