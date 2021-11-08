@@ -46,6 +46,9 @@ Desenvolver um modelo ML para reconhecer assinatura de digitação do usuário
 ***
 ## SPRINT04 - Doce de leite
 Essa sprint terá o foco em gerenciar o funcionamento da solução.  
+#### Serviço de identificação de digitação
+Transformar o ML de comportamento em um serviço.
+
 #### Configurar modelo ML
 Desativar escolher o modelo ML
 [linkar issue]
