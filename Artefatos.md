@@ -58,9 +58,12 @@ O artefato se encontra [nesse link](https://docs.google.com/document/d/1_pEmydnw
 Definir a interação com o resto do negócio
 O artefato se encontra [nesse link](https://drive.google.com/file/d/1_giX9Wv9Hq0VK4cirKPC-CQYVGUdtr9s/view?usp=sharing)
 
-#### Portifólio de serviços
+#### Portfólio de serviços
 Definir o produto como serviço.
-[Portifólio de serviços](https://docs.google.com/document/d/1Xhe2IeZcqRtI1EJrrxA76H-8Y32KthJI0eTxpYrZWW8/edit?usp=sharing) 
+[Portfólio de serviços](https://docs.google.com/document/d/1Xhe2IeZcqRtI1EJrrxA76H-8Y32KthJI0eTxpYrZWW8/edit?usp=sharing) 
+
+#### Catálogo de serviços
+[Catálogo de serviços](https://docs.google.com/spreadsheets/d/1sQTwkLU0umBxeewZE3yR72MS_myHhnbom3kERes44GQ/edit?usp=sharing) 
 
 ## Inteligência artificial
 [Machine Learning](https://github.com/gfborges/uol-unique-user-ml)
