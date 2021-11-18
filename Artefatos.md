@@ -56,7 +56,7 @@ Definir o plano estratégico do projeto.
 O artefato se encontra [nesse link](https://docs.google.com/document/d/1_pEmydnwAP4HVTks_pQweM30OcA3-m5s/edit?usp=sharing&ouid=116646626067355111918&rtpof=true&sd=true)
 #### BSC
 Definir a interação com o resto do negócio
-O artefato se encontra [nesse link](https://drive.google.com/file/d/1_giX9Wv9Hq0VK4cirKPC-CQYVGUdtr9s/view?usp=sharing)
+O artefato se encontra [nesse link](https://drive.google.com/file/d/1TbzjwlCUd98X_GnPZNnfHj_eEjGuyDD-/view?usp=sharing)
 
 #### Portfólio de serviços
 Definir o produto como serviço.
