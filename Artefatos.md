@@ -65,9 +65,9 @@ Definir o produto como serviço.
 [Portfólio de serviços](https://docs.google.com/document/d/1Xhe2IeZcqRtI1EJrrxA76H-8Y32KthJI0eTxpYrZWW8/edit?usp=sharing) 
 
 #### Catálogo de serviços
-[Catálogo de serviços](https://docs.google.com/spreadsheets/d/1sQTwkLU0umBxeewZE3yR72MS_myHhnbom3kERes44GQ/edit?usp=sharing)
-
+[Catálogo de serviços](https://docs.google.com/spreadsheets/d/1sQTwkLU0umBxeewZE3yR72MS_myHhnbom3kERes44GQ/edit?usp=sharing)   
 [Catálogo de serviços Online](https://fatec-uol-servicedesk.freshservice.com/support/catalog/items)
-
+#### PM Canvas
+O artefato se encontra nesse [link](https://docs.google.com/presentation/d/1nyDERTKRNRl649fNRkhIxKAjTMEwclJYZuqqFA2yW5E/edit?usp=sharing)
 ## Inteligência artificial
 [Machine Learning](https://github.com/gfborges/uol-unique-user-ml)
