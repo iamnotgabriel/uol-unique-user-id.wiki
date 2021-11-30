@@ -20,8 +20,8 @@ usuários novos já cadastrados.
 ## Written by:
  * [Gabriel B.](https://www.linkedin.com/in/gabriel-borges-61623b13a/)  - SM
  * [Gabriel M.](https://www.linkedin.com/in/skfree/)  - DEV
- * [Gustavo L.](#)  - DEV
+ * [Gustavo L.](https://www.linkedin.com/in/gustavo-lopes-3a255117b/)  - DEV
  * [Isabelle O.](https://www.linkedin.com/in/isabelle-f-oliveira/) - PO
  * [Samuel C.](https://www.linkedin.com/in/samuelcostacpv/)   - DEV
  * [Victoria R.](#) - DEV 
- * [Eduardo Q.](#)  - DEV
+ * [Eduardo Q.](https://www.linkedin.com/in/eduardo-querido-036540123/)  - DEV
