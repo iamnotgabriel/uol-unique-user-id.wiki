@@ -29,6 +29,6 @@ Cria um novo usuário.
 | gpuName | `string` | nome da placa de vídeo | `"radeon 9"` |    
 | cpuCores | `int` | quantidade de núcleos da cpu | `4` |     
 | keyUps | `int[]` | tempo em que cada tecla foi _solta_ ao digitar `aceito` | `[50,150,250,350,450,550]` |     
-| keyDowns | `int[]` | tempo em que cada tecla foi _apertada_ ao digitar `aceito` | `[0,100,200,300,400,500` |     
+| keyDowns | `int[]` | tempo em que cada tecla foi _apertada_ ao digitar `aceito` | `[0,100,200,300,400,500]` |     
 
 \*formato do ip é ipv4.  
