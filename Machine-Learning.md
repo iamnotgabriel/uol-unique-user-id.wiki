@@ -26,3 +26,21 @@ Lista todas as regras geradas pelo modelo Apriori.
 #### reponse
 Devolve lista de regra no mesmo formato do [endpoint de predict](https://github.com/gfborges/uol-unique-user-id/wiki/Machine-Learning#post-mldevicepredict).  
 Array([regra](https://github.com/gfborges/uol-unique-user-id/wiki/Machine-Learning#rule)>
+
+### POST /ml/dbscan/predict
+Classifica o a assinatura do usuário.
+#### request
+```sh
+curl --location --request POST 'https://unique-user-ml.herokuapp.com/ml/dbscan/predict' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "keyups": [50,150,250,350,450,500],
+    "keydowns": [0,100,200,300,400,550]
+}'
+```
+#### response
+```
+{
+    "id": "5b4838043f",
+}
+```
