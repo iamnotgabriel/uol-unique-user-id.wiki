@@ -18,10 +18,10 @@ usuários novos já cadastrados.
  - [repositório do front-end](https://github.com/gfborges/uol-unique-user-front-end)  
   
 ## Written by:
- * [Gabriel B.](#)  - SM
- * [Gabriel M.](#)  - DEV
+ * [Gabriel B.](https://www.linkedin.com/in/gabriel-borges-61623b13a/)  - SM
+ * [Gabriel M.](https://www.linkedin.com/in/skfree/)  - DEV
  * [Gustavo L.](#)  - DEV
- * [Isabelle O.](#) - PO
- * [Samuel C.](#)   - DEV
+ * [Isabelle O.](https://www.linkedin.com/in/isabelle-f-oliveira/) - PO
+ * [Samuel C.](https://www.linkedin.com/in/samuelcostacpv/)   - DEV
  * [Victoria R.](#) - DEV 
  * [Eduardo Q.](#)  - DEV
