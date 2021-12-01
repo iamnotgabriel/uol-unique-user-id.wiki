@@ -37,6 +37,8 @@ O artefato se encontra [neste link](https://docs.google.com/spreadsheets/d/1Mogf
 #### Gerenciamento de Risco
 O artefato se encontra [neste link](https://docs.google.com/document/d/1ADUL6Muboz7exdMdU1SNa-oouSNfCu5pQDeGpOCvPwI/edit?usp=sharing) 
 
+#### PM Canvas
+O artefato se encontra [neste link](https://docs.google.com/presentation/d/1nyDERTKRNRl649fNRkhIxKAjTMEwclJYZuqqFA2yW5E/edit?usp=sharing)
 
 ## Governança de TI
 #### Desing Thinking
